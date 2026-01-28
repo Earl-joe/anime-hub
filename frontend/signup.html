@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <div class="circle"></div>
+  <div class="circle"></div>
+
+  <div class="container">
+    <h2>Sign Up</h2>
+
+    <div class="input-group">
+  <label>Username</label>
+  <input id="usernameInput" placeholder="Enter your username" />
+</div>
+
+
+    <div class="input-group">
+      <label>Email</label>
+      <input id="emailInput" placeholder="Enter your email" />
+    </div>
+
+    <div class="input-group">
+      <label>Password</label>
+      <input id="passwordInput" placeholder="Enter your password" />
+    </div>
+
+    <button id="authBtn" onclick="registerUser()">Sign Up</button>
+    <a class="toggle" href="login.html">Already have an account? Login</a>
+     
+    <p class="error-message" id="errorMessage"></p>
+
+  </div>
+    <script src="signup.js"></script>
+</body>
+</html>

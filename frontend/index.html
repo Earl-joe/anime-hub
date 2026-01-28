@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Hub - Your Ultimate Anime Destination</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>🎌 Anime Hub</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#trending" class="nav-link">Trending</a></li>
+                <li><a href="#genres" class="nav-link">Genres</a></li>
+                <li><a href="#download" class="nav-link">Download</a></li>
+            </ul>
+            <a href="login.html">
+               <button class="login-btn">Login</button>
+            </a>
+
+            <input type="text" id="searchInput" placeholder="Search anime..." autocomplete="off">
+
+<div id="searchResults" class="search-results"></div>
+
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Anime Hub</h1>
+            <p class="hero-subtitle">Discover the latest and greatest anime series</p>
+
+        </div>
+        <div class="hero-anime">
+            <div class="floating-card">
+                <img src="https://cdn.myanimelist.net/images/anime/1764/126627.jpg" alt="Demon Slayer">
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Section -->
+    <section id="trending" class="section">
+        <div class="container">
+            <h2 class="section-title">🔥 Trending Now</h2>
+            <div class="anime-grid" id="trending-grid">
+                <!-- Anime cards will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Airing Section -->
+    <section id="airing" class="section">
+        <div class="container">
+            <h2 class="section-title">Currently Airing</h2>
+            <div class="anime-grid" id="aring-grid">
+                <!-- Anime cards will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Action Section -->
+   <section id="genre-section" class="section">
+    <div class="container">
+
+        <h2 class="section-title">Action Anime</h2>
+        <div id="action-grid" class="anime-grid"></div>
+
+        <h2 class="section-title">Romance Anime</h2>
+        <div id="romance-grid" class="anime-grid"></div>
+
+        <h2 class="section-title">Comedy Anime</h2>
+        <div id="comedy-grid" class="anime-grid"></div>
+
+    </div>
+</section>
+
+
+
+    <!-- Download Section -->
+    <section id="download" class="section download-section">
+        <div class="container">
+            <h2 class="section-title">📥 Where to Download</h2>
+            <div class="download-grid">
+                <div class="download-card">
+                    <div class="download-icon">📱</div>
+                    <h3>Mobile Apps</h3>
+                    <p>Download our mobile app for iOS and Android</p>
+                    <button class="glass-btn">Download App</button>
+                </div>
+                <div class="download-card">
+                    <div class="download-icon">💻</div>
+                    <h3>Desktop Client</h3>
+                    <p>Get the desktop version for Windows, Mac, and Linux</p>
+                    <button class="glass-btn">Download Desktop</button>
+                </div>
+                <div class="download-card">
+                    <div class="download-icon">🌐</div>
+                    <h3>Browser Extension</h3>
+                    <p>Add our extension to Chrome, Firefox, or Edge</p>
+                    <button class="glass-btn">Install Extension</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Anime Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="/script.js"></script>
+</body>
+</html>
+

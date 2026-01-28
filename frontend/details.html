@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Details - Anime Hub</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/details.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html"><h1>🎌 Anime Hub</h1></a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#trending" class="nav-link">Trending</a></li>
+                <li><a href="index.html#genres" class="nav-link">Genres</a></li>
+                <li><a href="index.html#download" class="nav-link">Download</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+    
+
+    <!-- Anime Details Section -->
+    <section class="anime-details">
+        <div class="container">
+            <button class="back-btn glass-btn" onclick="window.history.back()">← Back</button>
+            
+            <div class="details-content" id="anime-details">
+                <!-- Content will be populated by JavaScript -->
+            </div>
+
+            <!-- Watch/Download Section -->
+            <div class="watch-section">
+                <h2 class="section-title">Where to Watch & Download</h2>
+                <div class="platform-grid">
+                    <div class="platform-card">
+                        <div class="platform-icon">▶️</div>
+                        <h3>Stream Online</h3>
+                        <ul class="platform-list">
+                            <li><a href="#" class="platform-link">Crunchyroll</a></li>
+                            <li><a href="#" class="platform-link">Funimation</a></li>
+                            <li><a href="#" class="platform-link">Netflix</a></li>
+                            <li><a href="#" class="platform-link">Hulu</a></li>
+                        </ul>
+                    </div>
+                    <div class="platform-card">
+                        <div class="platform-icon">📥</div>
+                        <h3>Download Options</h3>
+                        <ul class="platform-list">
+                            <li><a href="#" class="platform-link">Torrent Sites</a></li>
+                            <li><a href="#" class="platform-link">Direct Download</a></li>
+                            <li><a href="#" class="platform-link">Mobile App</a></li>
+                            <li><a href="#" class="platform-link">Desktop Client</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Similar Anime Section -->
+            <div class="similar-section">
+                <h2 class="section-title">Similar Anime</h2>
+                <div class="anime-grid" id="similar-grid">
+                    <!-- Similar anime cards will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Anime Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="/details.js"></script>
+</body>
+</html>
+
